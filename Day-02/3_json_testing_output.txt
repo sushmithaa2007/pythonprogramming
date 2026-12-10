@@ -1,0 +1,23 @@
+JSON TEST RESULTS
+
+Ticket: 1
+Output: {"category": "Account"}
+Status: Valid JSON
+
+Ticket: 2
+Output: {"category": "Account"}
+Status: Valid JSON
+
+Ticket: 3
+Output: {"category": "Account"}
+Status: Valid JSON
+
+Ticket: 4
+Output: {"category": "Account"}
+Status: Valid JSON
+
+Ticket: 5
+Output: {"category": "Billing"}
+Status: Valid JSON
+
+FINAL JSON SCORE: 5 /5
