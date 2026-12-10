@@ -1,0 +1,17 @@
+Chat Turn 1:
+You can iterate over a list with a simple `for` loop, which assigns each element to a loop variable in turn. Inside the loop you can process or display the current item.
+
+```python
+items = ['apple', 'milk', 'rice', 'maggi', 'mushroom', 'chat-masala']
+for item in items:
+    print(item)
+```
+Chat Turn 2 (remembers Turn 1):
+Use an `if` test inside the loop to check the first character of each string (`item.startswith('m')`). Then print only those that satisfy the condition.
+
+```python
+items = ['apple', 'milk', 'rice', 'maggi', 'mushroom', 'chat-masala']
+for item in items:
+    if item.startswith('m'):
+        print(item)   # prints: milk, maggi, mushroom
+```
