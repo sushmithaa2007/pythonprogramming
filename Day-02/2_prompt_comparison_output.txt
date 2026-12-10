@@ -1,0 +1,17 @@
+ZERO-SHOT RESULTS
+1 Actual: Account | Predicted: Account
+2 Actual: Billing | Predicted: Account
+3 Actual: Shipping | Predicted: Account
+4 Actual: Technical | Predicted: Account
+5 Actual: Billing | Predicted: Account
+
+FEW-SHOT RESULTS
+1 Actual: Account | Predicted: Account
+2 Actual: Billing | Predicted: Account
+3 Actual: Shipping | Predicted: Account
+4 Actual: Technical | Predicted: Technical
+5 Actual: Billing | Predicted: Account
+
+FINAL SCORES
+Zero-shot: 1 /5
+Few-shot: 2 /5
